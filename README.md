@@ -47,15 +47,6 @@ The LM35 sensitivity is 10 mV/degree C. With a 2.56 V ADC reference and ideal 25
 
 The original report describes continuous acquisition and LCD updates. This archived source has not been freshly compiled or simulated for this repository. No compiled HEX or calibrated measurement data were supplied. The original C file is preserved unchanged and differs slightly from the report listing. Its EOC polling has no timeout, and the ADC clock depends on oscillator frequency and interrupt execution. The 24 MHz Keil setting with TH0=0xC2 gives an ideal toggle frequency of about 16.13 kHz for a classic 12-clock 8051, not a measured 15 kHz. Verify LCD character formatting, timing and reference scaling. No alarm is implemented in the recovered application.
 
-## Contributors
-
-| Contributor | Reported contribution |
-|---|---|
-| Sharan Dhnavanthry Sharma | Research, hardware selection, Proteus simulation and interfacing |
-| Vaishnavi Manoj Kulkarni | Hardware selection and logic |
-| Unnat Sukhdeve | Source code and hardware interfacing |
-| Prachi Sharma | Research and source code |
-
 ## Future work
 
 Calibrate ADC conversion, add EOC timeout, improve numeric formatting, and explore UART logging, threshold control and multichannel sensing.
